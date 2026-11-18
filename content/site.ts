@@ -28,7 +28,7 @@ const p = (id: string, sizes: number[], width: number, height: number, alt: stri
 // replaced by the client's own; the build report lists them.
 export const photos = {
   hero: p('f192740668', [500, 960, 1280], 1280, 1049, 'Vita tulpaner i en randig glasvas på ett ljust bord framför ett fönster', '40% 25%'),
-  servicesWedding: p('f61711770', [500, 960, 1280], 1280, 853, 'En brud i spetsklänning håller en bukett med rosa och vita rosor', '50% 40%'),
+  servicesWedding: p('f131377268', [500, 960, 1280], 1280, 853, 'En elfenbensvit brudklänning med ett smycke av pärlor och kristaller i midjan', '50% 50%'),
   servicesCorporate: p('f33307605', [500, 960], 960, 640, 'En galamiddag med dukade runda bord under en kupol med kristallkronor'),
   stepProposal: p('f181144114', [500, 960], 960, 722, 'Ett dukat bord med blommigt porslin, glas och en bukett vita blommor'),
   stepPlanning: p('f38690209', [500, 960], 960, 640, 'En konferenssal med publik på rader under kristallkronor'),
