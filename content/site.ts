@@ -27,7 +27,7 @@ const p = (id: string, sizes: number[], width: number, height: number, alt: stri
 // Stand-in photographs (Wikimedia Commons, via the design skill's photos.mjs). Each one is to be
 // replaced by the client's own; the build report lists them.
 export const photos = {
-  hero: p('f61710778', [500, 960, 1280, 1920], 1920, 1280, 'En gång mellan stolsrader mot en vit båge, med rosor i höga vaser längs gången', '40% 50%'),
+  hero: p('f192740668', [500, 960, 1280], 1280, 1049, 'Vita tulpaner i en randig glasvas på ett ljust bord framför ett fönster', '40% 25%'),
   servicesWedding: p('f61711770', [500, 960, 1280], 1280, 853, 'En brud i spetsklänning håller en bukett med rosa och vita rosor', '50% 40%'),
   servicesCorporate: p('f33307605', [500, 960], 960, 640, 'En galamiddag med dukade runda bord under en kupol med kristallkronor'),
   stepProposal: p('f181144114', [500, 960], 960, 722, 'Ett dukat bord med blommigt porslin, glas och en bukett vita blommor'),

@@ -1,12 +1,17 @@
 [
- {
-  "check": "copy-fact",
-  "target": "h1#hero-h \"Bröllop och event i Stockholm\"",
-  "reason": "The h1 names the place from the brief, Stockholm, after the Swedish preposition \"i\"; the checker only reads English prepositions (in, at, near) before a place name."
- },
- {
-  "check": "no-visual",
-  "target": "section#fragor",
-  "reason": "sections.md section 1 allows one section without a picture for an FAQ; a photograph in its left column breaks the right-line rule (one-sided) and on its right side the section outgrows its screen. Its neighbours, Om oss and the close, both carry photographs."
- }
+  {
+    "check": "copy-fact",
+    "target": "h1#hero-h \"Bröllop och event i Stockholm\"",
+    "reason": "The h1 names the place from the brief, Stockholm, after the Swedish preposition \"i\"; the checker only reads English prepositions (in, at, near) before a place name."
+  },
+  {
+    "check": "no-visual",
+    "target": "section#fragor",
+    "reason": "sections.md section 1 allows one section without a picture for an FAQ; a photograph in its left column breaks the right-line rule (one-sided) and on its right side the section outgrows its screen. Its neighbours, Om oss and the close, both carry photographs."
+  },
+  {
+    "check": "copy-headings",
+    "target": "h2#tjanster-h",
+    "reason": "The headings are Swedish and each names its section noun (Tjänster = services, Bilder = photographs, Frågor = questions, Bröllop = weddings); the checker only reads English nouns. Unchanged by this step, which only swaps the hero photograph."
+  }
 ]
