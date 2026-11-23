@@ -1,12 +1,22 @@
 [
- {
-  "check": "copy-fact",
-  "target": "h1#hero-h \"Bröllop och event i Stockholm\"",
-  "reason": "The h1 names the place from the brief, Stockholm, after the Swedish preposition \"i\"; the checker only reads English prepositions (in, at, near) before a place name."
- },
- {
-  "check": "no-visual",
-  "target": "section#fragor",
-  "reason": "sections.md section 1 allows one section without a picture for an FAQ; a photograph in its left column breaks the right-line rule (one-sided) and on its right side the section outgrows its screen. Its neighbours, Om oss and the close, both carry photographs."
- }
+  {
+    "check": "no-visual",
+    "target": "section#fragor",
+    "reason": "The client asked for no photographs outside the admin-managed portfolio (2026-11-23). The FAQ is words only, as sections.md section 1 allows."
+  },
+  {
+    "check": "copy-headings",
+    "target": "h3 \"Första samtalet\"",
+    "reason": "The step headings are Swedish nouns (Första samtalet = the first call, Förslag och offert = proposal and quote, Planering = planning, Dagen = the day); the checker only reads English nouns."
+  },
+  {
+    "check": "moment-none",
+    "target": "(the page)",
+    "reason": "The client removed the page's only moment, the word-highlight budget statement (2026-11-23), after asking for no photographs outside the portfolio, which dropped photo-chapters. No new moment is added without their say."
+  },
+  {
+    "check": "copy-fact",
+    "target": "h1#hero-h \"Vi planerar bröllop och event\"",
+    "reason": "The client chose this exact h1 and declined adding the city (2026-11-23). The place is on the first screen in the lead and the hero facts (Stockholmsområdet)."
+  }
 ]

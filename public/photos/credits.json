@@ -2,34 +2,33 @@
  "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
  "photos": [
   {
-   "file": "photo-f61710778.jpg",
+   "file": "photo-f192740668.jpg",
    "files": [
-    "photo-f61710778-500.jpg",
-    "photo-f61710778-960.jpg",
-    "photo-f61710778-1280.jpg",
-    "photo-f61710778.jpg"
+    "photo-f192740668-500.jpg",
+    "photo-f192740668-960.jpg",
+    "photo-f192740668.jpg"
    ],
-   "id": "f61710778",
-   "alt": "Aisle for a Wedding (Unsplash)",
-   "by": "Shardayyy Photography shardayyy",
-   "licence": "CC0",
-   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "page": "https://commons.wikimedia.org/wiki/File:Aisle_for_a_Wedding_(Unsplash).jpg",
+   "id": "f192740668",
+   "alt": "White tulips in white filigree vase",
+   "by": "Kotivalo",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:White_tulips_in_white_filigree_vase.jpg",
    "source": "Wikimedia Commons"
   },
   {
-   "file": "photo-f61711770.jpg",
+   "file": "photo-f131377268.jpg",
    "files": [
-    "photo-f61711770-500.jpg",
-    "photo-f61711770-960.jpg",
-    "photo-f61711770.jpg"
+    "photo-f131377268-500.jpg",
+    "photo-f131377268-960.jpg",
+    "photo-f131377268.jpg"
    ],
-   "id": "f61711770",
-   "alt": "22, Bridal bouquet (Unsplash)",
-   "by": "Alvin Mahmudov alvinmahmudov",
+   "id": "f131377268",
+   "alt": "Wedding dress detail (31201868345)",
+   "by": "freestocks.org from Olsztyn, Poland",
    "licence": "CC0",
    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "page": "https://commons.wikimedia.org/wiki/File:22,_Bridal_bouquet_(Unsplash).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wedding_dress_detail_(31201868345).jpg",
    "source": "Wikimedia Commons"
   },
   {

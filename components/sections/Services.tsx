@@ -1,7 +1,7 @@
 import { site } from '../../content/site';
-import Img from '../Img';
 
-// Tjänster: the brief's two side-by-side cards, as open tiles (the photograph on top, the words under it).
+// Tjänster: the brief's two side-by-side cards, type-led (no photographs outside the portfolio): each
+// open card leads with its line of work set large, then its title, its text and what is included.
 export default function Services() {
   const s = site.services;
   return (
@@ -13,12 +13,15 @@ export default function Services() {
         </div>
         <div className="grid">
           {s.items.map((it) => (
-            <article className="tile tile--wide span-6" key={it.title}>
-              <div className="tile__media">
-                <Img k={it.photo} sizes="(max-width: 1023px) 100vw, 50vw" />
-              </div>
-              <div className="tile__head"><h3>{it.title}</h3></div>
+            <article className="card card--open text-card span-6" key={it.title}>
+              <p className="t-stat" aria-hidden="true">{it.word}</p>
+              <h3>{it.title}</h3>
               <p>{it.body}</p>
+              <ul className="rows">
+                {it.includes.map((x) => (
+                  <li key={x}><span className="rows__name">{x}</span></li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>

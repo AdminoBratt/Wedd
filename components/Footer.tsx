@@ -1,26 +1,21 @@
 import { site } from '../content/site';
-import Img from './Img';
 import Arrow from './Arrow';
 
-// footer.closing: row 1 the dealt close (close-photo; the brief's Kontakt section), row 2 footer-columns.
+// footer.closing: row 1 the close (close-type, words only; the brief's Kontakt section: the h2 and a line,
+// then call and email large across the .wrap), row 2 footer-columns.
 export default function Footer() {
   const f = site.footer;
   return (
     <footer className="footer closing" id="kontakt" aria-labelledby="close-h">
       <div className="wrap">
-        <div className="closing__cta close--photo">
-          <div className="section-head--split">
-            <div>
-              <h2 id="close-h">{site.close.h2}</h2>
-              <p className="t-lead">{site.close.lead}</p>
-            </div>
-            <div className="btn-row">
-              <a className="btn btn--primary" href={site.phoneHref}>{site.actions.call}<Arrow /></a>
-              <a className="btn btn--secondary" href={site.emailHref}>{site.actions.email}</a>
-            </div>
+        <div className="closing__cta close--type">
+          <div className="section-head">
+            <h2 id="close-h">{site.close.h2}</h2>
+            <p>{site.close.lead}</p>
           </div>
-          <div className="close__media">
-            <Img k="close" sizes="(max-width: 639px) 150vw, 100vw" />
+          <div className="btn-row">
+            <a className="btn btn--primary" href={site.phoneHref}>{site.actions.call}<Arrow /></a>
+            <a className="btn btn--secondary" href={site.emailHref}>{site.actions.email}</a>
           </div>
         </div>
         <div className="closing__links">

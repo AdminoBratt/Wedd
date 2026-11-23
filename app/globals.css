@@ -14,14 +14,14 @@
   --display-tracking-xl: -0.026em;
 }
 
-/* page CSS, tablet only (640 to 1023, layout-v4.md section 2): keep each section on its screens there.
-   The portfolio keeps its three photographs across, the two service tiles turn portrait so they fill
-   their screen, and the about photograph is shorter so the stacked split fits one screen. */
+/* page CSS, tablet only (640 to 1023, layout-v4.md section 2): the portfolio keeps its three
+   photographs across, so its two groups stay on their screens there. */
 @media (min-width: 640px) and (max-width: 1023px) {
   #portfolio .grid > .tile { grid-column: auto / span 4; }
-  #tjanster .tile { --tile-ratio: 4 / 5; }
-  #om .frame { --ratio: 50%; }
 }
+
+/* page CSS: the process steps are a list of cards; no bullets or list indent */
+.steps { list-style: none; margin: 0; padding: 0; }
 
 /* page CSS, phone only: the portfolio photographs square, so its two groups fit its two phone screens */
 @media (max-width: 639px) {
@@ -38,3 +38,29 @@
 .group-head { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: center; justify-content: space-between; }
 .group-head > .tile__head { margin: 0; }
 @media (max-width: 639px) { .group-head > .btn { width: 100%; } }
+
+/* page CSS: the type-led text cards (services, steps, values) that took the photographs' place. Open
+   on the page ground under one hairline; the large word or number leads, then the h3 and the text. */
+.text-card { gap: var(--s-4); padding-top: var(--s-6); border-top: 1px solid var(--line); }
+.text-card > p { color: var(--ink); }
+/* the lead word or number at display size (the kit's .card > p would set it to body size) */
+.text-card > p.t-stat { font-size: clamp(48px, 3.2vw + 28px, 80px); line-height: 1; margin: 0 0 var(--s-6); }
+.text-card > .rows { margin-top: var(--s-4); }
+
+/* page CSS: Om oss, the story set large in the display face across the wrap */
+#om .about__story { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(20px, 2.3vw + 11px, 44px); line-height: 1.25; letter-spacing: var(--display-tracking); max-width: 32ch; margin: 0; }
+#om .about { display: grid; gap: var(--s-8); }
+/* Om oss values: a plain list across, each under one hairline, the name in the text face at 500 */
+.values { margin: 0; row-gap: var(--s-6); }
+.values .value { display: grid; gap: var(--s-2); align-content: start; padding-top: var(--s-6); border-top: 1px solid var(--line); }
+.values dt { font-weight: 500; font-size: var(--t-card); }
+.values dd { margin: 0; color: var(--ink); max-width: 52ch; }
+
+/* Arbetsgång: the step numbers lead at the largest display size, so the four steps hold their screen */
+.steps > .text-card > p.t-stat { font-size: clamp(64px, 6vw + 20px, 128px); margin-bottom: var(--s-8); }
+/* phone: the lead words and numbers a step smaller, the steps two-up, so the sections keep to their screens */
+@media (max-width: 639px) {
+  .text-card > p.t-stat, .steps > .text-card > p.t-stat { font-size: 36px; margin-bottom: var(--s-3); }
+  .steps > .text-card { grid-column: auto / span 6; }
+  .steps { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}

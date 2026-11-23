@@ -4,7 +4,6 @@ import Footer from '../components/Footer';
 import Hero from '../components/sections/Hero';
 import Services from '../components/sections/Services';
 import Process from '../components/sections/Process';
-import Statement from '../components/sections/Statement';
 import Portfolio from '../components/sections/Portfolio';
 import About from '../components/sections/About';
 import Faq from '../components/sections/Faq';
@@ -19,7 +18,6 @@ export default function Page() {
         <Hero />
         <Services />
         <Process />
-        <Statement />
         <Portfolio />
         <About />
         <Faq />
