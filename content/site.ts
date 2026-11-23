@@ -1,42 +1,6 @@
-// All copy, contacts, photo paths and credits for the page. Everything here is a placeholder
-// (BRIEF.md): swap the real name, phone, email, photographs and story in this one file.
-
-export type Photo = {
-  src: string;
-  srcSet: string;
-  width: number;
-  height: number;
-  alt: string;
-  /** object-position, when the subject is off centre */
-  pos?: string;
-};
-
-const p = (id: string, sizes: number[], width: number, height: number, alt: string, pos?: string): Photo => {
-  const files = sizes.map((w, i) => (i === sizes.length - 1 && w > 960 ? `/photos/photo-${id}.jpg ${w}w` : `/photos/photo-${id}-${w}.jpg ${w}w`));
-  const last = sizes[sizes.length - 1];
-  return {
-    src: last > 960 ? `/photos/photo-${id}.jpg` : `/photos/photo-${id}-${last}.jpg`,
-    srcSet: files.join(', '),
-    width,
-    height,
-    alt,
-    pos,
-  };
-};
-
-// Stand-in photographs (Wikimedia Commons, via the design skill's photos.mjs). Each one is to be
-// replaced by the client's own; the build report lists them.
-export const photos = {
-  hero: p('f192740668', [500, 960, 1280], 1280, 1049, 'Vita tulpaner i en randig glasvas på ett ljust bord framför ett fönster', '40% 25%'),
-  servicesWedding: p('f131377268', [500, 960, 1280], 1280, 853, 'En elfenbensvit brudklänning med ett smycke av pärlor och kristaller i midjan', '50% 50%'),
-  servicesCorporate: p('f33307605', [500, 960], 960, 640, 'En galamiddag med dukade runda bord under en kupol med kristallkronor'),
-  stepProposal: p('f181144114', [500, 960], 960, 722, 'Ett dukat bord med blommigt porslin, glas och en bukett vita blommor'),
-  stepPlanning: p('f38690209', [500, 960], 960, 640, 'En konferenssal med publik på rader under kristallkronor'),
-  stepDay: p('f61708616', [500, 960, 1280], 1280, 853, 'Brudparets skor på ett trägolv, bruna skor bredvid vita klackskor'),
-  stepCall: p('f117883894', [500, 960, 1280], 1280, 853, 'En hand skriver med penna i en anteckningsbok'),
-  about: p('f108169023', [500, 960, 1280], 1280, 848, 'Ett bordsarrangemang med vita blommor och vinglas på ett dukat bord'),
-  close: p('f28183529', [500, 960, 1280], 1280, 853, 'En dukad festlokal med runda bord och fönster mot vattnet'),
-};
+// All copy, contacts and credits for the page. Everything here is a placeholder (BRIEF.md): swap the
+// real name, phone, email and story in this one file. The page shows no photographs outside the
+// portfolio, whose pictures are managed at /admin (content/gallery.json).
 
 export const site = {
   name: 'Sigge Bratt Event',
@@ -72,9 +36,17 @@ export const site = {
     { href: '#fragor', label: 'Frågor' },
   ],
 
+  // hero-word: the h1 ends on one live word that cycles through what is planned (the first is the static text)
   hero: {
-    h1: 'Bröllop och event i Stockholm',
+    h1: 'I Stockholm planerar vi',
+    words: ['bröllop', 'julfester', 'galor', 'konferenser', 'kundkvällar'],
     lead: 'Hela planeringen av bröllop och företagsevent, från första samtalet till dagen, i alla budgetnivåer.',
+    facts: [
+      { dt: 'Uppdrag', dd: 'Bröllop och företagsevent' },
+      { dt: 'Område', dd: 'Stockholmsområdet' },
+      { dt: 'Budget', dd: 'Alla budgetnivåer' },
+      { dt: 'Pris', dd: 'Offert efter första samtalet' },
+    ],
   },
 
   services: {
@@ -82,14 +54,16 @@ export const site = {
     lead: 'Ni har samma kontakt från första samtalet till dagen, oavsett om det gäller ert bröllop eller företagets gala.',
     items: [
       {
+        word: 'Bröllop',
         title: 'Planerar hela bröllopet',
         body: 'Lokal, leverantörer, budget och tidsplan, från första mötet till bröllopsdagen. Stora och små budgetar planeras lika noga.',
-        photo: 'servicesWedding' as const,
+        includes: ['Lokal', 'Leverantörer', 'Budget och tidsplan', 'Ledning på bröllopsdagen'],
       },
       {
+        word: 'Företagsevent',
         title: 'Planerar företagsevent hela vägen',
         body: 'Koncept, lokal, leverantörer, logistik och ledning på plats. Julfester och kundkvällar lika väl som konferenser, galor och lanseringar.',
-        photo: 'servicesCorporate' as const,
+        includes: ['Koncept', 'Lokal och leverantörer', 'Logistik', 'Ledning på plats'],
       },
     ],
   },
@@ -101,22 +75,18 @@ export const site = {
       {
         title: 'Första samtalet',
         body: 'Ni ringer eller mejlar. Vi pratar om datum, antal gäster, ungefärlig budget och vad som är viktigast för er.',
-        photo: 'stepCall' as const,
       },
       {
         title: 'Förslag och offert',
         body: 'Ni får ett skriftligt förslag med upplägg och pris. Ingenting bokas förrän ni har sagt ja.',
-        photo: 'stepProposal' as const,
       },
       {
         title: 'Planering',
         body: 'Vi bokar lokal och leverantörer, håller budget och tidsplan och stämmer av med er längs vägen.',
-        photo: 'stepPlanning' as const,
       },
       {
         title: 'Dagen',
         body: 'Vi är på plats från första leveransen till sista gästen och tar hand om det som dyker upp.',
-        photo: 'stepDay' as const,
       },
     ],
   },
@@ -204,11 +174,10 @@ export const site = {
   },
 
   deal: `type: service (site-kind other)
-     deal: hero photo (printed with --hero: the brief asks for a full-bleed photograph; the dealer gave split),
-           nav nav-centre, close close-photo, footer footer-columns (re-dealt: footer-dark's recipe is for software and product, footer-visit needs a street the brief lacks), rhythm dark-band (portfolio), buttons tonal, mark arc,
+     deal: hero word (the client asked for no photographs outside the portfolio; word is the type-led hero for a service),
+           nav nav-centre, close close-type (close-photo dropped with the photographs), footer footer-columns (re-dealt: footer-dark's recipe is for software and product, footer-visit needs a street the brief lacks), rhythm dark-band (portfolio), buttons tonal, mark arc,
            palette blush-sage-slate, type source-serif (the first serif pairing: the brief asks for serif display
            headlines; zilla and host were dealt first), radius soft, grounds none
-     moments: photo-chapters (#arbetsgang, the four steps), word-highlight (#budget, the budget statement)`,
+     moments: word-highlight (#budget, the budget statement); photo-chapters dropped with the photographs`,
 };
 
-export type PhotoKey = keyof typeof photos;
