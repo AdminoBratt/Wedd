@@ -47,10 +47,6 @@
 .text-card > p.t-stat { font-size: clamp(48px, 3.2vw + 28px, 80px); line-height: 1; margin: 0 0 var(--s-6); }
 .text-card > .rows { margin-top: var(--s-4); }
 
-/* page CSS: the hero's live word keeps room for its descenders (bröllop, kundkvällar) inside its clip */
-.hero--word .ly-word { margin-bottom: -.22em; }
-.hero--word .ly-word > span { padding-bottom: .22em; }
-
 /* page CSS: Om oss, the story set large in the display face across the wrap */
 #om .about__story { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(20px, 2.3vw + 11px, 44px); line-height: 1.25; letter-spacing: var(--display-tracking); max-width: 32ch; margin: 0; }
 #om .about { display: grid; gap: var(--s-8); }
