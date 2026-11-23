@@ -20,8 +20,8 @@
   #portfolio .grid > .tile { grid-column: auto / span 4; }
 }
 
-/* page CSS: the process steps and the values are lists of cards; no bullets or list indent */
-.steps, .values { list-style: none; margin: 0; padding: 0; }
+/* page CSS: the process steps are a list of cards; no bullets or list indent */
+.steps { list-style: none; margin: 0; padding: 0; }
 
 /* page CSS, phone only: the portfolio photographs square, so its two groups fit its two phone screens */
 @media (max-width: 639px) {
@@ -50,9 +50,17 @@
 /* page CSS: Om oss, the story set large in the display face across the wrap */
 #om .about__story { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(20px, 2.3vw + 11px, 44px); line-height: 1.25; letter-spacing: var(--display-tracking); max-width: 32ch; margin: 0; }
 #om .about { display: grid; gap: var(--s-8); }
+/* Om oss values: a plain list across, each under one hairline, the name in the text face at 500 */
+.values { margin: 0; row-gap: var(--s-6); }
+.values .value { display: grid; gap: var(--s-2); align-content: start; padding-top: var(--s-6); border-top: 1px solid var(--line); }
+.values dt { font-weight: 500; font-size: var(--t-card); }
+.values dd { margin: 0; color: var(--ink); max-width: 52ch; }
+
+/* Arbetsgång: the step numbers lead at the largest display size, so the four steps hold their screen */
+.steps > .text-card > p.t-stat { font-size: clamp(64px, 6vw + 20px, 128px); margin-bottom: var(--s-8); }
 /* phone: the lead words and numbers a step smaller, the steps two-up, so the sections keep to their screens */
 @media (max-width: 639px) {
-  .text-card > p.t-stat { font-size: 36px; margin-bottom: var(--s-3); }
+  .text-card > p.t-stat, .steps > .text-card > p.t-stat { font-size: 36px; margin-bottom: var(--s-3); }
   .steps > .text-card { grid-column: auto / span 6; }
   .steps { grid-template-columns: repeat(12, minmax(0, 1fr)); }
 }

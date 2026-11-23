@@ -13,5 +13,10 @@
     "check": "moment-none",
     "target": "(the page)",
     "reason": "The client removed the page's only moment, the word-highlight budget statement (2026-11-23), after asking for no photographs outside the portfolio, which dropped photo-chapters. No new moment is added without their say."
+  },
+  {
+    "check": "copy-fact",
+    "target": "h1#hero-h \"Vi planerar bröllop och event\"",
+    "reason": "The client chose this exact h1 and declined adding the city (2026-11-23). The place is on the first screen in the lead and the hero facts (Stockholmsområdet)."
   }
 ]
