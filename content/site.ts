@@ -36,10 +36,10 @@ export const site = {
     { href: '#fragor', label: 'Frågor' },
   ],
 
-  // hero-word: the h1 ends on one live word that cycles through what is planned (the first is the static text)
+  // hero-word: the h1 ends on one live phrase that cycles through what is planned, each with its own possessive (the first is the static text)
   hero: {
-    h1: 'I Stockholm planerar vi',
-    words: ['bröllop', 'julfester', 'galor', 'konferenser', 'kundkvällar'],
+    h1: 'Sigge planerar',
+    words: ['ditt bröllop', 'din julfest', 'din gala', 'din konferens', 'din kundkväll'],
     lead: 'Hela planeringen av bröllop och företagsevent, från första samtalet till dagen, i alla budgetnivåer.',
     facts: [
       { dt: 'Uppdrag', dd: 'Bröllop och företagsevent' },

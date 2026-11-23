@@ -1,10 +1,5 @@
 [
   {
-    "check": "copy-fact",
-    "target": "h1#hero-h \"I Stockholm planerar vi",
-    "reason": "The h1 names the place from the brief, Stockholm, after the Swedish preposition \"I\"; the checker only reads English prepositions (in, at, near) before a place name. The hero facts also give the place (Stockholmsområdet)."
-  },
-  {
     "check": "no-visual",
     "target": "section#fragor",
     "reason": "The client asked for no photographs outside the admin-managed portfolio (2026-11-23). The FAQ is words only, as sections.md section 1 allows."
