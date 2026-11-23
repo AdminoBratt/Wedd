@@ -91,15 +91,6 @@ export const site = {
     ],
   },
 
-  statement: {
-    label: 'Budget',
-    // one strong word or phrase goes in <strong> (word-highlight)
-    before: 'Vi planerar i ',
-    strong: 'alla budgetnivåer',
-    after:
-      '. Ett litet bröllop i stadshuset och en gala för hela företaget får samma planering. Budgeten avgör vad vi bokar, aldrig hur noga vi är.',
-  },
-
   // the photographs themselves are managed at /admin (content/gallery.json)
   portfolio: {
     h2: 'Bilder från bröllop och företagsevent',
@@ -159,7 +150,7 @@ export const site = {
     lede: 'Bröllop och företagsevent i Stockholm.',
     columns: [
       { title: 'Uppdrag', links: [{ href: '#tjanster', label: 'Tjänster' }, { href: '#arbetsgang', label: 'Arbetsgång' }] },
-      { title: 'Arbete', links: [{ href: '#portfolio', label: 'Portfolio' }, { href: '#budget', label: 'Budget' }] },
+      { title: 'Arbete', links: [{ href: '#portfolio', label: 'Portfolio' }, { href: '#kontakt', label: 'Kontakt' }] },
       { title: 'Byrån', links: [{ href: '#om', label: 'Om oss' }, { href: '#fragor', label: 'Frågor' }] },
     ],
     placeTitle: 'Plats',
@@ -178,6 +169,6 @@ export const site = {
            nav nav-centre, close close-type (close-photo dropped with the photographs), footer footer-columns (re-dealt: footer-dark's recipe is for software and product, footer-visit needs a street the brief lacks), rhythm dark-band (portfolio), buttons tonal, mark arc,
            palette blush-sage-slate, type source-serif (the first serif pairing: the brief asks for serif display
            headlines; zilla and host were dealt first), radius soft, grounds none
-     moments: word-highlight (#budget, the budget statement); photo-chapters dropped with the photographs`,
+     moments: none (photo-chapters dropped with the photographs, word-highlight with the budget statement, both at the client's request)`,
 };
 

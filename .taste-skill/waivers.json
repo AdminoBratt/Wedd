@@ -11,7 +11,12 @@
   },
   {
     "check": "copy-headings",
-    "target": "h2#tjanster-h",
-    "reason": "The headings are Swedish and each names its section noun (Tjänster = services, Bilder = photographs, Frågor = questions, Bröllop = weddings); the checker only reads English nouns. Unchanged by this step, which only swaps the hero photograph."
+    "target": "h3 \"Första samtalet\"",
+    "reason": "The step headings are Swedish nouns (Första samtalet = the first call, Förslag och offert = proposal and quote, Planering = planning, Dagen = the day); the checker only reads English nouns."
+  },
+  {
+    "check": "moment-none",
+    "target": "(the page)",
+    "reason": "The client removed the page's only moment, the word-highlight budget statement (2026-11-23), after asking for no photographs outside the portfolio, which dropped photo-chapters. No new moment is added without their say."
   }
 ]
