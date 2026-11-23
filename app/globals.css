@@ -42,6 +42,21 @@
 /* page CSS: the type-led text cards (services, steps, values) that took the photographs' place. Open
    on the page ground under one hairline; the large word or number leads, then the h3 and the text. */
 .text-card { gap: var(--s-4); padding-top: var(--s-6); border-top: 1px solid var(--line); }
-.text-card > .t-stat { margin: 0 0 var(--s-6); }
-.text-card > .rows { margin-top: var(--s-4); }
 .text-card > p { color: var(--ink); }
+/* the lead word or number at display size (the kit's .card > p would set it to body size) */
+.text-card > p.t-stat { font-size: clamp(48px, 3.2vw + 28px, 80px); line-height: 1; margin: 0 0 var(--s-6); }
+.text-card > .rows { margin-top: var(--s-4); }
+
+/* page CSS: the hero's live word keeps room for its descenders (bröllop, kundkvällar) inside its clip */
+.hero--word .ly-word { margin-bottom: -.22em; }
+.hero--word .ly-word > span { padding-bottom: .22em; }
+
+/* page CSS: Om oss, the story set large in the display face across the wrap */
+#om .about__story { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(20px, 2.3vw + 11px, 44px); line-height: 1.25; letter-spacing: var(--display-tracking); max-width: 32ch; margin: 0; }
+#om .about { display: grid; gap: var(--s-8); }
+/* phone: the lead words and numbers a step smaller, the steps two-up, so the sections keep to their screens */
+@media (max-width: 639px) {
+  .text-card > p.t-stat { font-size: 36px; margin-bottom: var(--s-3); }
+  .steps > .text-card { grid-column: auto / span 6; }
+  .steps { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
