@@ -1,6 +1,6 @@
 # Sigge Bratt Event
 
-A one-page marketing site for a Stockholm wedding and corporate event planner, built with Next.js and exported as a fully static site. The page is in Swedish. Its one job is to get visitors to **call or email**, so there are no forms, and the phone and email stay one tap away at every scroll position.
+A one-page marketing site for a Stockholm wedding and corporate event planner, built with Next.js and exported as a fully static site. Its one job is to get visitors to **call or email**, so there are no forms, and the phone and email stay one tap away at every scroll position.
 
 > **Live demo:** https://ubiquitous-gumption-53926f.netlify.app/
 >
